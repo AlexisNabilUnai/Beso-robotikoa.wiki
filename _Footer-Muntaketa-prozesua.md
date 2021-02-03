@@ -49,7 +49,7 @@ Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izate
 10- 2M1 pieza inprimatua erabiliko da pauso honetan, bertan, alboetan, lehen erabilitako T2M1D eta T2M1 pieza inprimatuak joango dira. Alde bakoitzean torloju (M3 X 25mm) bat jarriko da, kanpotik 2M1 piezaren barrura joango da, eta T2M1D eta T2M1-ren behekaldean jarritako azkoinetatik (M3) sartuko da.
 
 
-![10. Pausoa](https://drive.google.com/file/d/1D4dz6hXvzYOdUqvUHfE4UcFKtIhe4jHC/view?usp=sharing)
+![10. Pausoa](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/10.%20Pausoa.PNG)
 
 
 11- Ondoren, 2M1 pieza inprimatuan, alboetan, lau azkoin autoblokatzaile (M5) jarriko dira, lau albo bakoitzean, guztira, 8. Kanpoaldetik, albo bakoitzean, motor Nema 23 motor bat jarriko da, eta kanpotik, motorretatik, lau torloju (M5 X 14mm) sartuko dira eta azkoin autoblokatzailean finkatuko dira, horrela, motorrak finko geratuko dira gure piezan.
