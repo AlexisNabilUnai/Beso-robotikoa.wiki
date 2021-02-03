@@ -43,7 +43,7 @@ Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izate
 9- T2M1D pieza inprimatua erabiliko da, lehendabizi, 3 errodamendu (4mm X 13mm X 5mm, hirurak bat bezala jarri behar dira, hau da, hirurak juntu jarriko dira) jarriko dira goiko aldean, eta errodamenduaren atzean, azkoin bat (M4). Errondamenduaren aurrekaldean, torloju bat (M4 X 20mm) jarriko da, eta errodamenduaren barrutik sartuko da eta M4 azkoinatik aterako da. Azkenik, behekaldean azkoin bat jarriko da (M3). Prozesu hau, bi aldiz egin beharko da, T2M1 pieza inprimatuarekin, pieza berdina da, eta honelako bi erabiliko dira beranduago.
 
 
-![9. Pausoa](https://drive.google.com/file/d/1vmURaKLJgfN7oNjudaeItO4LBTJA2R2B/view?usp=sharing)
+![9. Pausoa](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/9.%20Pausoa.PNG)
 
 
 10- 2M1 pieza inprimatua erabiliko da pauso honetan, bertan, alboetan, lehen erabilitako T2M1D eta T2M1 pieza inprimatuak joango dira. Alde bakoitzean torloju (M3 X 25mm) bat jarriko da, kanpotik 2M1 piezaren barrura joango da, eta T2M1D eta T2M1-ren behekaldean jarritako azkoinetatik (M3) sartuko da.
@@ -55,9 +55,8 @@ Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izate
 11- Ondoren, 2M1 pieza inprimatuan, alboetan, lau azkoin autoblokatzaile (M5) jarriko dira, lau albo bakoitzean, guztira, 8. Kanpoaldetik, albo bakoitzean, motor Nema 23 motor bat jarriko da, eta kanpotik, motorretatik, lau torloju (M5 X 14mm) sartuko dira eta azkoin autoblokatzailean finkatuko dira, horrela, motorrak finko geratuko dira gure piezan.
 
 
-![11. Pausoa (Alde batetik)](https://drive.google.com/file/d/1Yz5ym3vZHAZjm23l9Um2AB4lKVDqEYia/view?usp=sharing)
-
-![11. Pausoa (Beste aldetik)](https://drive.google.com/file/d/1ZczRvwHtzK-BTo9I42Z6eduYQsqZd40v/view?usp=sharing)
+![11. Pausoa (Alde batetik)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/11.%20Pausoa.PNG)
+![11. Pausoa (Beste Aldetik)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/11.%20Pausoa%20(2).PNG)
 
 
 
