@@ -1,4 +1,6 @@
-Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izateko
+Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izateko:
+
+
 1- Lehendabiziko pausoa M5 x 20mm-ko torlojuak 5mm X 16mm X 5mm-ko errodamentuetan sartu beharko ditugu, hauek sartu ondoren, zuriune-barra batetik pasako beharko ditugu torlojuak.(Honetako 8 montatu beharko ditugu)
 
 ![1. Pausoa](https://drive.google.com/file/d/1Yy4vc8Yfs6J4j2mJgAyCBhIH17URH95s/view?usp=sharing)
@@ -15,23 +17,18 @@ Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izate
 
 ![4. Pausoa](https://drive.google.com/file/d/1FJtQ3k7iHX3CGeiZ1grpzG3lapQP5KbC/view?usp=sharing)
 
-5- Motor nema 17 luzea, 1M3 pieza imprimatuan sartuko da, goiko aldean polea bat (5 mm) jarri beharko da, eta polean, korda jarri beharko da. Korda aurreko pausoan muntatutako
-piezan (1M2A + 1M1A) jarriko da, modu honen bitartez motorra mugituko du gure oinarri birakorra (korda tente geratu behar da). 1ME pieza inprimatuan lau torloju (M3 X 10mm)
-sartu beharko dira, motorra finkatuta egon dezan. Azkenik, beste lau torloju (M3 X 20mm, allen) jarriko dira pieza inprimatuaren alboetan, eta torlojuen atzeko partean, lau azkoin
-(M3) horrela, egurrezko xaflan finkatuko da.
+5- Motor nema 17 luzea, 1M3 pieza imprimatuan sartuko da, goiko aldean polea bat (5 mm) jarri beharko da, eta polean, korda jarri beharko da. Korda aurreko pausoan muntatutako piezan (1M2A + 1M1A) jarriko da, modu honen bitartez motorra mugituko du gure oinarri birakorra (korda tente geratu behar da). 1ME pieza inprimatuan lau torloju (M3 X 10mm) sartu beharko dira, motorra finkatuta egon dezan. Azkenik, beste lau torloju (M3 X 20mm, allen) jarriko dira pieza inprimatuaren alboetan, eta torlojuen atzeko partean, lau azkoin (M3) horrela, egurrezko xaflan finkatuko da.
 
 
 ![5. Pausoa](https://drive.google.com/file/d/11EbuOS3fwHFtmeRPiahLqoj_fVDNMCJA/view?usp=sharing)
 
 
-6- Orain, 2M2H pieza inprimatuan lau azkoin autoblokatzaile (M4) jarriko dira, korda egongo den aldean (kordaren marka ikusten da argi pieza inprimatuan). Atzeko partean, 
-2 azkoin (M4) jarriko dira, goiko aldean.
+6- Orain, 2M2H pieza inprimatuan lau azkoin autoblokatzaile (M4) jarriko dira, korda egongo den aldean (kordaren marka ikusten da argi pieza inprimatuan). Atzeko partean, 2 azkoin (M4) jarriko dira, goiko aldean.
 
 ![6. Pausoa](https://drive.google.com/file/d/1BdXv5pBRD0R6UszdDQki9LNHYJPyjTyV/view?usp=sharing)
 
 
-7- Ondoren, 2M2M pieza inprimatua erabiliko da, pieza hau 2M2H-ren berdina da. Bertan, lau torloju (M4 X 40mm) jarriko dira, kordaren aldean, hain zuzen ere. Beheko aldean,
-aurreko piezan bezala, 2 azkoin (M4) jarriko dira.
+7- Ondoren, 2M2M pieza inprimatua erabiliko da, pieza hau 2M2H-ren berdina da. Bertan, lau torloju (M4 X 40mm) jarriko dira, kordaren aldean, hain zuzen ere. Beheko aldean, aurreko piezan bezala, 2 azkoin (M4) jarriko dira.
 
 
 ![7. Pausoa](https://drive.google.com/file/d/1vuRgA_K0P3FEltQojAXVjUbiCrilghZL/view?usp=sharing)
@@ -43,27 +40,42 @@ aurreko piezan bezala, 2 azkoin (M4) jarriko dira.
 ![8. Pausoa](https://drive.google.com/file/d/1IT4ZQpK__2MIH6lIpIX41aC-3W--QZps/view?usp=sharing)
 
 
-9- T2M1D pieza inprimatua erabiliko da, lehendabizi, 3 errodamendu (4mm X 13mm X 5mm, hirurak bat bezala jarri behar dira, hau da, hirurak juntu jarriko dira) jarriko
-dira goiko aldean, eta errodamenduaren atzean, azkoin bat (M4). Errondamenduaren aurrekaldean, torloju bat (M4 X 20mm) jarriko da, eta errodamenduaren barrutik sartuko da
-eta M4 azkoinatik aterako da. Azkenik, behekaldean azkoin bat jarriko da (M3). Prozesu hau, bi aldiz egin beharko da, T2M1 pieza inprimatuarekin, pieza berdina da, eta
-honelako bi erabiliko dira beranduago.
+9- T2M1D pieza inprimatua erabiliko da, lehendabizi, 3 errodamendu (4mm X 13mm X 5mm, hirurak bat bezala jarri behar dira, hau da, hirurak juntu jarriko dira) jarriko dira goiko aldean, eta errodamenduaren atzean, azkoin bat (M4). Errondamenduaren aurrekaldean, torloju bat (M4 X 20mm) jarriko da, eta errodamenduaren barrutik sartuko da eta M4 azkoinatik aterako da. Azkenik, behekaldean azkoin bat jarriko da (M3). Prozesu hau, bi aldiz egin beharko da, T2M1 pieza inprimatuarekin, pieza berdina da, eta honelako bi erabiliko dira beranduago.
 
 
 ![9. Pausoa](https://drive.google.com/file/d/1vmURaKLJgfN7oNjudaeItO4LBTJA2R2B/view?usp=sharing)
 
 
-10- 2M1 pieza inprimatua erabiliko da pauso honetan, bertan, alboetan, lehen erabilitako T2M1D eta T2M1 pieza inprimatuak joango dira. Alde bakoitzean torloju (M3 X 25mm)
-bat jarriko da, kanpotik 2M1 piezaren barrura joango da, eta T2M1D eta T2M1-ren behekaldean jarritako azkoinetatik (M3) sartuko da.
-11- Ondoren, 2M1 pieza inprimatuan, alboetan, lau azkoin autoblokatzaile (M5) jarriko dira, lau albo bakoitzean, guztira, 8. Kanpoaldetik, albo bakoitzean, motor Nema 23
-motor bat jarriko da, eta kanpotik, motorretatik, lau torloju (M5 X 14mm) sartuko dira eta azkoin autoblokatzailean finkatuko dira, horrela, motorrak finko geratuko dira
-gure piezan.
-12- Motorraren bukaeran (2M1 piezaren kanpotik sartu da, eta barruan, motorraren bukaera dago), polea bat jarriko da, bi motor daudenez, bi polea jarri beharko dira 
-(T5 8mm-koak).
-13- 2M1 piezaren goikaldean, bi zulo handi ikus daiteke, bertan, errodamendu bat (8mm X 22mm X 7mm-koak) jarriko da, bi alde dituenez, bi errodamendu jarriko dira.
-2M2 pieza (pieza hau lehen batutako bi piezak dira, 2M2H eta 2M2M), bi zuloen artean jarriko da, korda erabiliko behar da berriz pieza honetan, korda, poleatik pasa eta
-2M2 piezan jarriko da (lehen bezala, tente geratuko beharko da. Piezan ondo ikusten da kordaren markan pieza inprimatuan, beraz, bertan sartuko dira). Behin korda 
-tente dagoela, barra laua sartuko da errodamendu baten aldetik, eta beste aldetik aterako da (barra alde batetik bestera joango da 2M2 piezaren barrutik pasa ondoren). Hau
-egin ondoren, pieza finkatuko da eta beste atal bat egina egongo da.
+10- 2M1 pieza inprimatua erabiliko da pauso honetan, bertan, alboetan, lehen erabilitako T2M1D eta T2M1 pieza inprimatuak joango dira. Alde bakoitzean torloju (M3 X 25mm) bat jarriko da, kanpotik 2M1 piezaren barrura joango da, eta T2M1D eta T2M1-ren behekaldean jarritako azkoinetatik (M3) sartuko da.
+
+
+![10. Pausoa](https://drive.google.com/file/d/1D4dz6hXvzYOdUqvUHfE4UcFKtIhe4jHC/view?usp=sharing)
+
+
+11- Ondoren, 2M1 pieza inprimatuan, alboetan, lau azkoin autoblokatzaile (M5) jarriko dira, lau albo bakoitzean, guztira, 8. Kanpoaldetik, albo bakoitzean, motor Nema 23 motor bat jarriko da, eta kanpotik, motorretatik, lau torloju (M5 X 14mm) sartuko dira eta azkoin autoblokatzailean finkatuko dira, horrela, motorrak finko geratuko dira gure piezan.
+
+
+![11. Pausoa (Alde batetik)](https://drive.google.com/file/d/1Yz5ym3vZHAZjm23l9Um2AB4lKVDqEYia/view?usp=sharing)
+
+![11. Pausoa (Beste aldetik)](https://drive.google.com/file/d/1ZczRvwHtzK-BTo9I42Z6eduYQsqZd40v/view?usp=sharing)
+
+
+
+12- Motorraren bukaeran (2M1 piezaren kanpotik sartu da, eta barruan, motorraren bukaera dago), polea bat jarriko da, bi motor daudenez, bi polea jarri beharko dira (T5 8mm-koak).
+
+
+![12. Pausoa](https://drive.google.com/file/d/1UYssMIx7LJy4ELiR-ZJ6cPXRMOxAhwjc/view?usp=sharing)
+
+
+13- 2M1 piezaren goikaldean, bi zulo handi ikus daiteke, bertan, errodamendu bat (8mm X 22mm X 7mm-koak) jarriko da, bi alde dituenez, bi errodamendu jarriko dira. 2M2 pieza (pieza hau lehen batutako bi piezak dira, 2M2H eta 2M2M), bi zuloen artean jarriko da, korda erabiliko behar da berriz pieza honetan, korda, poleatik pasa eta 2M2 piezan jarriko da (lehen bezala, tente geratuko beharko da. Piezan ondo ikusten da kordaren markan pieza inprimatuan, beraz, bertan sartuko dira). Behin korda tente dagoela, barra laua sartuko da errodamendu baten aldetik, eta beste aldetik aterako da (barra alde batetik bestera joango da 2M2 piezaren barrutik pasa ondoren). Hau egin ondoren, pieza finkatuko da eta beste atal bat egina egongo da.
+
+
+
+![13. Pausoa (1)](https://drive.google.com/file/d/1gyvf8Ml0unWpHkBnKPWdkfp3GZtXR8jW/view?usp=sharing)
+![13. Pausoa (2)](https://drive.google.com/file/d/1QNwGF0E_nwNrsBd-AhHu376k2wEFMepW/view?usp=sharing)
+
+
+
 14- Pieza 2M1 piezaren alde batean, 2 zulo ikus daitezke, bertan, kanpoaldetik, 2 tartekatu (M4) sartuko dira. Kanpoaldetik ere, bi torloju sartu beharko dira (M5 X 25mm allen)
 T2M1D eta T2M1 pieza inprimatuak finkatuta geratzeko. 2M2 piezan, aurreko pausoan egindakoa, barra laua sartu da alde batetik eta 2M1 piezatik pasa ondoren, beste aldera
 eraman da. Errodamenduak jarritako lekuan, kanpoaldetik 3 tartekatu (M3) sartuko dira, bi alde daudenez, 6 tartekatuko izango dira guztira. 2M1 pieza inprimatua (tapa), jarriko
