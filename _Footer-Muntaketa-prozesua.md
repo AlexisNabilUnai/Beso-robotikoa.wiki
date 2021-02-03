@@ -130,7 +130,11 @@ Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izate
 20- Orain, T4M pieza inprimatuan errodamendua (3mm X 10mm X 4mm) sartuko da, eta alde batetik torlojua (M3 X 20mm) eta bestetik, berriz, M3 azkoina. Oraintxe bertan egindako T4M pieza, T3M moduluan sartuko da, eta moduluaren kanpoaldetik torloju bat (M3 X 30mm) sartuko da, azkoin (M3) bat jarri ondoren torlojuaren kanpoaldean, T4M pieza mugitu ez dezan. Azkenik, T3M moduluaren alboetan bi zulo berdinak daude, bertan, errodamendu bat (8mm X 22mm X 7mm-koa, errodamendu bat alde bakoitzean, guztira 2) sartuko da.
 
 
+![20. Pausoa (1)](https://drive.google.com/file/d/18dY81UcYSzu29Jf-WKxdgtEyFCc32ctO/view?usp=sharing)
+![20. Pausoa (2)](https://drive.google.com/file/d/19ozxIVki_RS3mirBahQfI9yOPc-Bhpzs/view?usp=sharing)
 
+
+21- Pieza inprimatua 4M2C eta 4M2 bat egingo dira oraingo pausoan, horretarako, korda jarriko den piezan (argazkian problemarik gabe identifikatu daiteke) hiru torloju (M4 X 25mm) sartuko dira albo batetik, eta kontrako aldean, hiru azkoin (M3) jarriko dira. Goiko zatian, bi hutsune daukagu 
 
 
 
