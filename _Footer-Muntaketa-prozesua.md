@@ -117,12 +117,21 @@ Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izate
 
 
 
-19- 3M2C pieza inprimatuan Nema 17 (34mm-koa) motor bat jarriko da. Inprimatutako piezaren albo batean, 2 torloju sartu beharko dira (M3 X 10mm). Motorra eta torlojuak jarri
-ondoren, akoplagailu (8mm-5mm-koa) bat jarriko da motorraren irteeran. Akoplagailuaren ondoren, errodamendu bat (8mm X 22mm X 7mm-koa) jarri beharko da, eta honen bukaeran,
-barra hariztaketa bat (42mm-koa) sartu beharko da. Ondoren, 4M1 pieza inprimatuan, errodamendu bat (8mm X 22mm X 7mm-koa) azkoin autoblokatzaile (M8) baten azpian jarriko da.
-Bukatzeko, tapa bat jarriko da hau ez ikusteko (TBB pieza inprimatua), tapa jarri baino lehen, bi zulotxoetatik, bi tartekatu (M3) jarriko dira, orduan, tapa jarri eta ondoren,
-2 torloju (M3 X 12mm) sartuko dira tapan, eta tartekatuetatik pasatuko dira. Modu honen bitartez, 3M2C eta 4M1 piezak, bat egingo dute, bata bestearen gainean.
-20- Orain, T4M pieza inprimatuan errodamendua sartuko da, eta alde batetik torlojua (M3 X 20mm) eta bestetik, berriz, M3 azkoina. Oraintxe bertan egindako T4M pieza, T3M
-moduluan sartuko da, eta moduluaren kanpoaldetik torloju bat (M3 X 30mm) sartuko da, azkoin (M3) bat jarri ondoren torlojuaren kanpoaldean, T4M pieza mugitu ez dezan.
-Azkenik, T3M moduluaren alboetan bi zulo berdinak daude, bertan, errodamendu bat (8mm X 22mm X 7mm-koa, errodamendu bat alde bakoitzean, guztira 2) sartuko da.
+19- 3M2C pieza inprimatuan Nema 17 (34mm-koa) motor bat jarriko da. Inprimatutako piezaren albo batean, 2 torloju sartu beharko dira (M3 X 10mm). Motorra eta torlojuak jarri ondoren, akoplagailu (8mm-5mm-koa) bat jarriko da motorraren irteeran. Akoplagailuaren ondoren, errodamendu bat (8mm X 22mm X 7mm-koa) jarri beharko da, eta honen bukaeran, barra hariztaketa bat (42mm-koa) sartu beharko da. Ondoren, 4M1 pieza inprimatuan, errodamendu bat (8mm X 22mm X 7mm-koa) azkoin autoblokatzaile (M8) baten azpian jarriko da. Bukatzeko, tapa bat jarriko da hau ez ikusteko (TBB pieza inprimatua), tapa jarri baino lehen, bi zulotxoetatik, bi tartekatu (M3) jarriko dira, orduan, tapa jarri eta ondoren, 2 torloju (M3 X 12mm) sartuko dira tapan, eta tartekatuetatik pasatuko dira. Modu honen bitartez, 3M2C eta 4M1 piezak, bat egingo dute, bata bestearen gainean.
+
+
+![19. Pausoa (1)](https://drive.google.com/file/d/1iiGoHknrN3v7dTy26idESmP408A1eR50/view?usp=sharing)
+![19. Pausoa (2)](https://drive.google.com/file/d/1AJ6mIvqjrojVkiwwliuWW67yslhVWf6M/view?usp=sharing)
+![19. pausoa (3)](https://drive.google.com/file/d/1vNtC6op39Gqn8KfwDrPQtsO5d8-bdwPm/view?usp=sharing)
+
+
+
+
+20- Orain, T4M pieza inprimatuan errodamendua (3mm X 10mm X 4mm) sartuko da, eta alde batetik torlojua (M3 X 20mm) eta bestetik, berriz, M3 azkoina. Oraintxe bertan egindako T4M pieza, T3M moduluan sartuko da, eta moduluaren kanpoaldetik torloju bat (M3 X 30mm) sartuko da, azkoin (M3) bat jarri ondoren torlojuaren kanpoaldean, T4M pieza mugitu ez dezan. Azkenik, T3M moduluaren alboetan bi zulo berdinak daude, bertan, errodamendu bat (8mm X 22mm X 7mm-koa, errodamendu bat alde bakoitzean, guztira 2) sartuko da.
+
+
+
+
+
+
 Paso 4 (lo de abajo de la pinza, el principio)
