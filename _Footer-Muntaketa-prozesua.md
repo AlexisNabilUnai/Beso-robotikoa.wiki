@@ -3,41 +3,41 @@ Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izate
 
 1- Lehendabiziko pausoa M5 x 20mm-ko torlojuak 5mm X 16mm X 5mm-ko errodamentuetan sartu beharko ditugu, hauek sartu ondoren, zuriune-barra batetik pasako beharko ditugu torlojuak.(Honetako 8 montatu beharko ditugu)
 
-![1. Pausoa](https://drive.google.com/file/d/1Yy4vc8Yfs6J4j2mJgAyCBhIH17URH95s/view?usp=sharing)
+![1. Pausoa](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/paso%201.PNG)
 
 2- Hurrengo pausoan, pieza inprimatuta bat hasiko da erabiltzen, 1M2A oinarri birakorra hain zuzen ere. Xulotxoen bukaeran M5 azkoin autoblokatzaileak jarriko dira, 8 izango dira. Azkenik, 2 errodamendu jarriko ditugu, 8mm X 22mm X 7mm-koak, lehenengoaoinarriaren goiko aldean eta bigarrena oinarriaren behekaldean 
 
-![2. Pausoa](https://drive.google.com/file/d/1KmwWHON821EI2GU5Bmvabr5jpdbNXRwn/view?usp=sharing)
+![2. Pausoa](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/2.%20Pausoa.PNG)
 
 3- 1M1A oinarri birakorra erabilikoa dugu, bertan 6 zulotxo daude alboetan (argazkia) eta zulotxo horietan M4 azkoin autoblokatzaileak sartuko dira. Piezaren erdian, zulo handi bat dago, eta bertan, 8mm X 20mm-ko zuriune-barra bat jarriko da M8 X 65mm-ko torloju batekin.
 
-![3. Pausoa](https://drive.google.com/file/d/1KIe2ZwWEQW2luhoC6Ffwvv4TZS77wdN-/view?usp=sharing)
+![3. Pausoa](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/3.%20Pausoa.PNG)
 
 4- 1M2A eta 1M1A oinarri birakorrak bata bestearen gainean jarriko ditugu, horretarako, lehen pausoan muntatutako torlojuak sartuko ditugu bigarren pausuko xulotxoetan, M5 azkoin autoblokatzaileak jarri diren tokian. 3 pausoan sartutako M8 X 65mm torlojua 1M2A-n sartuko da, bertan zulo handi bat badago ere, modu honetan, bi oinarri birakorrak bat izango dira.    
 
-![4. Pausoa](https://drive.google.com/file/d/1FJtQ3k7iHX3CGeiZ1grpzG3lapQP5KbC/view?usp=sharing)
+![4. Pausoa](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/4.%20Pausoa.PNG)
 
 5- Motor nema 17 luzea, 1M3 pieza imprimatuan sartuko da, goiko aldean polea bat (5 mm) jarri beharko da, eta polean, korda jarri beharko da. Korda aurreko pausoan muntatutako piezan (1M2A + 1M1A) jarriko da, modu honen bitartez motorra mugituko du gure oinarri birakorra (korda tente geratu behar da). 1ME pieza inprimatuan lau torloju (M3 X 10mm) sartu beharko dira, motorra finkatuta egon dezan. Azkenik, beste lau torloju (M3 X 20mm, allen) jarriko dira pieza inprimatuaren alboetan, eta torlojuen atzeko partean, lau azkoin (M3) horrela, egurrezko xaflan finkatuko da.
 
 
-![5. Pausoa](https://drive.google.com/file/d/11EbuOS3fwHFtmeRPiahLqoj_fVDNMCJA/view?usp=sharing)
+![5. Pausoa](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/5.%20Pausoa.PNG)
 
 
 6- Orain, 2M2H pieza inprimatuan lau azkoin autoblokatzaile (M4) jarriko dira, korda egongo den aldean (kordaren marka ikusten da argi pieza inprimatuan). Atzeko partean, 2 azkoin (M4) jarriko dira, goiko aldean.
 
-![6. Pausoa](https://drive.google.com/file/d/1BdXv5pBRD0R6UszdDQki9LNHYJPyjTyV/view?usp=sharing)
+![6. Pausoa](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/6.%20pausoa.PNG)
 
 
 7- Ondoren, 2M2M pieza inprimatua erabiliko da, pieza hau 2M2H-ren berdina da. Bertan, lau torloju (M4 X 40mm) jarriko dira, kordaren aldean, hain zuzen ere. Beheko aldean, aurreko piezan bezala, 2 azkoin (M4) jarriko dira.
 
 
-![7. Pausoa](https://drive.google.com/file/d/1vuRgA_K0P3FEltQojAXVjUbiCrilghZL/view?usp=sharing)
+![7. Pausoa](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/7.%20Pausoa.PNG)
 
 
 8- Aurreko bi prozesuetan lortutako emaitzak batuko dira. 2M2H eta 2M2M piezak elkartuko dira, piezak berdinak izatean, problemarik gabe batuko dira.
 
 
-![8. Pausoa](https://drive.google.com/file/d/1IT4ZQpK__2MIH6lIpIX41aC-3W--QZps/view?usp=sharing)
+![8. Pausoa](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/8.%20Pausoa.PNG)
 
 
 9- T2M1D pieza inprimatua erabiliko da, lehendabizi, 3 errodamendu (4mm X 13mm X 5mm, hirurak bat bezala jarri behar dira, hau da, hirurak juntu jarriko dira) jarriko dira goiko aldean, eta errodamenduaren atzean, azkoin bat (M4). Errondamenduaren aurrekaldean, torloju bat (M4 X 20mm) jarriko da, eta errodamenduaren barrutik sartuko da eta M4 azkoinatik aterako da. Azkenik, behekaldean azkoin bat jarriko da (M3). Prozesu hau, bi aldiz egin beharko da, T2M1 pieza inprimatuarekin, pieza berdina da, eta honelako bi erabiliko dira beranduago.
