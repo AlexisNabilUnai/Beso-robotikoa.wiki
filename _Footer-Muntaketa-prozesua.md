@@ -1,4 +1,4 @@
-Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izateko:
+#Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izateko:
 
 
 1- Lehendabiziko pausoa M5 x 20mm-ko torlojuak 5mm X 16mm X 5mm-ko errodamentuetan sartu beharko ditugu, hauek sartu ondoren, zuriune-barra batetik pasako beharko ditugu torlojuak.(Honetako 8 montatu beharko ditugu)
@@ -124,9 +124,10 @@ Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izate
 ![20. Pausoa (1)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/20.Pausoa%20(1).PNG)
 ![20. Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/20.%20Pausoa%20(2).PNG)
 
-21- Pieza inprimatua 4M2C eta 4M2 bat egingo dira oraingo pausoan, horretarako, korda jarriko den piezan (argazkian problemarik gabe identifikatu daiteke) hiru torloju (M4 X 25mm) sartuko dira albo batetik, eta kontrako aldean, hiru azkoin (M3) jarriko dira. Goiko zatian, bi hutsune daukagu pieza bakoitzeko, beraz, lau hutsune horietan, lau azkoin autoblokatzaile (M4) sartuko dira.
+21- Pieza inprimatua 4M2C eta 4M2 bat egingo dira oraingo pausoan, horretarako, korda jarriko den piezan (argazkian problemarik gabe identifikatu daiteke) hiru torloju (M4 X 25mm) sartuko dira albo batetik, eta kontrako aldean, hiru azkoin (M3) jarriko dira. Goiko zatian, bi hutsune daukagu pieza bakoitzeko, beraz, lau hutsune horietan, lau azkoin autoblokatzaile (M4) sartuko dira. Ondoren, 4M2 (orain sortutako modulua, 4M2C eta 4M2 pieza inprimatuak bat egiterakoan) modulua T3M moduluarekin bat egingo da, horretarako 80mm-ko barra laua erabiliko da.
 
-![21. Pausoa](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/21.%20Pausoa.PNG)
+![21. Pausoa (1)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/21.%20Pausoa.PNG)
+![21. Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/22.%20Pausoa.PNG)
 
 
 
