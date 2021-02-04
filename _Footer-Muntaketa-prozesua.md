@@ -157,5 +157,13 @@ Lehendabiziko pausoa M5 x 20mm-ko torlojuak 5mm X 16mm X 5mm-ko errodamentuetan 
 
 
 
+25- Orain, 2M moduluan, bi errodamendu (8mm X 22mm X 7mm) jarriko dira, bat albo batean, eta beste, kontrako alboan. Azkenik, lehen osaturiko modulua (herraminta modulua + 4M2C eta 4M2 + T3M), 2M moduluarekin bat egingo da, horretarako, barra lau (114mm-koa) bat erabili beharko da.
+
+
+![25. Pausoa (1)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/29.%20Pausoa.PNG)
+![25. Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/30.%20Pausoa.PNG)
+
+
+
 
 Paso 4 (lo de abajo de la pinza, el principio)
