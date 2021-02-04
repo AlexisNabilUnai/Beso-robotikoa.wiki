@@ -140,4 +140,7 @@ Lehendabiziko pausoa M5 x 20mm-ko torlojuak 5mm X 16mm X 5mm-ko errodamentuetan 
 
 
 
+
+
+
 Paso 4 (lo de abajo de la pinza, el principio)
