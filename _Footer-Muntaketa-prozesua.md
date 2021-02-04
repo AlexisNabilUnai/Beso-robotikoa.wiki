@@ -1,4 +1,4 @@
-#Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izateko:
+## Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izateko:
 
 
 1- Lehendabiziko pausoa M5 x 20mm-ko torlojuak 5mm X 16mm X 5mm-ko errodamentuetan sartu beharko ditugu, hauek sartu ondoren, zuriune-barra batetik pasako beharko ditugu torlojuak.(Honetako 8 montatu beharko ditugu)
