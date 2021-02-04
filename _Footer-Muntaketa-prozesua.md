@@ -164,6 +164,13 @@ Lehendabiziko pausoa M5 x 20mm-ko torlojuak 5mm X 16mm X 5mm-ko errodamentuetan 
 ![25. Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/30.%20Pausoa.PNG)
 
 
+26- Nema 17 motorea (R1:5) 2M moduluan finkatuko da, 4 torloju sartuko dira kanpoaldetik, hau da, motorea jarri den kontrako aldetik. Azkenik, polea bat (8mm-koa). Ondoren, korda jarri beharko da (beti bezala, tente geratu beharko da), korda, poleatik pasa eta mihizketa 4 moduluan finkatuko da (aragazkian, argi ikus daiteke modulu honek kordaren forma daukala bertatik pasa dezan). Azkenik, tapak (3M1) jarri beharko dira eta 3 torloju (M3 X 10mm) tapa bakoitzeko erabiliko dira tapak finkatzeko.
+
+
+![26. Pausoa (1)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/31.%20Pausoa.PNG)
+![26. Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/32.%20Pausoa.PNG)
+
+
 
 
 Paso 4 (lo de abajo de la pinza, el principio)
