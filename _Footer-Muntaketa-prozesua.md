@@ -140,6 +140,21 @@ Lehendabiziko pausoa M5 x 20mm-ko torlojuak 5mm X 16mm X 5mm-ko errodamentuetan 
 
 
 
+23- Orain, herraminta modulua (3D pieza inprimatuen bariazioekin sorturiko pintza) 4M2C eta 4M2 sorturiko moduluarekin bat egingo da. Horretarako, 4 torloju (M3 X 16mm) jarriko dira. Herraminta modulua funtzionatu dezan (pintza ireki eta ixteko) servo motore bat jarriko beharko da, horretarako, 4 torloju (M3 X 10MM) sartuko dira servo motoretik eta herraminta moduluan finkatuko da servoa.
+
+
+![23. Pausoa (1)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/25.%20Pausoa.PNG)
+![23. Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/26.%20Pausoa.PNG)
+
+
+
+
+24- Herraminta modulua + 4M2C eta 4M2 moduluak + T3M modulua, mihiztaketa 4 moduluarekin juntatuko da, horretarako, 4 torloju (M3 X 16mm) jarri beharko dira. Ondoren, beste mihizketa 4 modulua egongo da, eta horretarako, 6 azkoin (M3) eta 6 torloju (M3 X 40mm) jarri beharko dira. Azkoinak, lehenengo mihizketako mudulutik sartuko dira, kanpotik, torlojuak berriz, bigarren mihizketako modulutik, hau da, korda jartzeko daukan mihiztaketa.
+
+
+![24. Pausoa (1)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/27.%20Pausoa.PNG)
+![24 Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/28.%20Pausoa.PNG)
+
 
 
 
