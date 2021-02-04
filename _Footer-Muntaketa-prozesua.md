@@ -131,5 +131,13 @@ Lehendabiziko pausoa M5 x 20mm-ko torlojuak 5mm X 16mm X 5mm-ko errodamentuetan 
 ![21. Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/22.%20Pausoa.PNG)
 
 
+22- Aurreko pausoan elkartutako bi moduluetan (4M2C + 4M2 eta T3M), Nema 14 motorra jarriko da, motorra finkatzeko 4 torloju (M3 X 8mm) jarriko dira. Motorra pieza mugitu dezan, polea bat (T5, 5mm-koa) jarriko da motorraren irteeran. Poleatik korda bat jarriko behar da (korda tente egon beharko du ondo funtzionatu dezan), eta korda hau, 4M2C + 4M2 moduluan sartu beharko da (argazkian argi ikus daiteke moduluan kordaren "marka"). Azkenik, T3M moduluan, tapak jarriko dira (inprimatutako pieza 4M1 tapa), tapa jarri baino lehen, alde bakoitzeko 3 tartekatu (M3) jarri beharko dira, guztira, 6. Azkenik torloju bat (M3 X 12mm) tartekatu bakoitzeko jarriko da (guztira 6 torloju).
+
+
+
+![22. Pausoa (1)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/23.%20Pausoa.PNG)
+![22. Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/24.%20Pausoa.PNG)
+
+
 
 Paso 4 (lo de abajo de la pinza, el principio)
