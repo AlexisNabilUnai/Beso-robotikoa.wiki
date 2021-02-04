@@ -124,7 +124,9 @@ Ondoren adieraziko ditugu jarraitutako pausoak beso robotikoa muntatu ahal izate
 ![20. Pausoa (1)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/20.Pausoa%20(1).PNG)
 ![20. Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/20.%20Pausoa%20(2).PNG)
 
-21- Pieza inprimatua 4M2C eta 4M2 bat egingo dira oraingo pausoan, horretarako, korda jarriko den piezan (argazkian problemarik gabe identifikatu daiteke) hiru torloju (M4 X 25mm) sartuko dira albo batetik, eta kontrako aldean, hiru azkoin (M3) jarriko dira. Goiko zatian, bi hutsune daukagu 
+21- Pieza inprimatua 4M2C eta 4M2 bat egingo dira oraingo pausoan, horretarako, korda jarriko den piezan (argazkian problemarik gabe identifikatu daiteke) hiru torloju (M4 X 25mm) sartuko dira albo batetik, eta kontrako aldean, hiru azkoin (M3) jarriko dira. Goiko zatian, bi hutsune daukagu pieza bakoitzeko, beraz, lau hutsune horietan, lau azkoin autoblokatzaile (M4) sartuko dira.
+
+![21. Pausoa](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/21.%20Pausoa.PNG)
 
 
 
