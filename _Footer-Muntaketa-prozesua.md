@@ -177,8 +177,10 @@ Lehendabiziko pausoa M5 x 20mm-ko torlojuak 5mm X 16mm X 5mm-ko errodamentuetan 
 ![27. Pausoa (1)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/33.%20Pausoa.PNG)
 ![27. Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/34.%20Pausoa.PNG)
 ![27. Pausoa (3)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/35.%20Pausoa.PNG)
+![27. Pausoa (4)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/36.%20Pausoa.PNG)
 
 
 
 
-Paso 4 (lo de abajo de la pinza, el principio)
+
+KARKASA ELEKTRONIKOA
