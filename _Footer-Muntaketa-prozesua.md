@@ -183,9 +183,7 @@ Lehendabiziko pausoa M5 x 20mm-ko torlojuak 5mm X 16mm X 5mm-ko errodamentuetan 
 ![27. Pausoa (3)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/35.%20Pausoa.PNG)<p align="center">
   <img width="300" height="400"
 
-![27. Pausoa (4)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/36.%20Pausoa.PNG) <p align="center">
-  <img width="300" height="400"
-
+![27. Pausoa (4)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/36.%20Pausoa.PNG) 
 
 
 
