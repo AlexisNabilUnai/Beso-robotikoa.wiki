@@ -174,16 +174,22 @@ Lehendabiziko pausoa M5 x 20mm-ko torlojuak 5mm X 16mm X 5mm-ko errodamentuetan 
 27- Orain, basea finkatu eta osatuko da. 1M2 modulua egurrezko xaflan (basea) finkatuko da, horretarako, 4 azkoin autoblokatzaile (M4) sartuko dira moduluaren azpitik eta goitik 4 torloju (M4 X 40mm) sartuko dira, 1M2 modulua xaflan finkatzeko. Ondoren, aurreko atal guztietan sorturiko modulu handi hori 1M1 moduluan finkatuko da 6 torlojuen bitartez (M4 X 45mm-koa). Oraintxe bertan finkatutako moduluekin 1M2 modulua gehituko da, torloju (M8 X 65mm) eta azkoin autoblokatzaile (M8) baten bitartez. Azkenik, 1M3 modulua atal guztien sorturiko modulu handiaren ondoan finkatuko da, bertan, motore eta polea bat jarriko dira, gainera, hau finkatzeko, 4 torloju (M4 X 30mm) eta 4 azkoin autoblokatzaile (M4) erabiliko dira.
 
 
-![27. Pausoa (1)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/33.%20Pausoa.PNG)<p align="center">
-  <img width="300" height="400"
+![27. Pausoa (1)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/33.%20Pausoa.PNG)
 
-![27. Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/34.%20Pausoa.PNG)<p align="center">
-  <img width="300" height="400"
+![27. Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/34.%20Pausoa.PNG)
 
-![27. Pausoa (3)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/35.%20Pausoa.PNG)<p align="center">
-  <img width="300" height="400"
-
+![27. Pausoa (3)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/35.%20Pausoa.PNG)
+  
 ![27. Pausoa (4)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/36.%20Pausoa.PNG) 
+
+
+
+28- Azkeneko pausoa, driverrak karkasa baten barruan (3D) jartzea izango da, hau egingo da driverrak txukun egon daitezen eta ez ikus dezan muntaketa guztia kable guztiekin etabar. Horretarako, kontrolatzaileen euskarri bat (3D pieza inprimatua) egingo da, driverrak bertan finkatzeko. Hau egin ondoren, karkasa jarriko da (3D pieza inprimatua) honen gainean, driverrak izkutuz. Behin hau jartzerakoan, haizgailu modulua jarriko da (3D pieza inprimatua), haizgailuarekin driverrak ez dira gainberotuko. Modulua finkatzeko, 4 torloju (M3 X 35mm-koak) jarriko dira karkasa finkatzeko. Azkenik, sortutako karkasa elektronikoaren modulua egurrezko xaflara finkatuko da bi torloju (M4 X 30mm) inpiniko dira.
+
+![28. Pausoa (1)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/37.%20Pausoa.PNG)
+![28. Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/38.%20Pausoa.PNG)
+![28. Pausoa (3)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/39.%20Pausoa.PNG)
+
 
 
 
