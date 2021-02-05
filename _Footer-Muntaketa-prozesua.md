@@ -5,8 +5,7 @@
 Lehendabiziko pausoa M5 x 20mm-ko torlojuak 5mm X 16mm X 5mm-ko errodamentuetan sartu beharko ditugu, hauek sartu ondoren, zuriune-barra batetik pasako beharko ditugu torlojuak.(Honetako 8 montatu beharko ditugu)
 
 
-<p align="center">
-<img width="300" height="400" ![1. Pausoa](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/paso%201.PNG)
+![1. Pausoa](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/paso%201.PNG)
 
 2- Hurrengo pausoan, pieza inprimatuta bat hasiko da erabiltzen, 1M2A oinarri birakorra hain zuzen ere. Xulotxoen bukaeran M5 azkoin autoblokatzaileak jarriko dira, 8 izango dira. Azkenik, 2 errodamendu jarriko ditugu, 8mm X 22mm X 7mm-koak, lehenengoaoinarriaren goiko aldean eta bigarrena oinarriaren behekaldean 
 
