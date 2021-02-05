@@ -190,10 +190,3 @@ Lehendabiziko pausoa M5 x 20mm-ko torlojuak 5mm X 16mm X 5mm-ko errodamentuetan 
 ![28. Pausoa (1)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/37.%20Pausoa.PNG)
 ![28. Pausoa (2)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/38.%20Pausoa.PNG)
 ![28. Pausoa (3)](https://github.com/AlexisNabilUnai/Beso-robotikoa/blob/main/Argazkiak/39.%20Pausoa.PNG)
-
-
-
-
-
-
-KARKASA ELEKTRONIKOA
